@@ -109,4 +109,9 @@ Authors:
   \item Alexsandro Prado \email{alexsandro.prado@ufersa.edu.br} (\href{https://orcid.org/0000-0002-7072-3621}{ORCID})
 }
 
+Other contributors:
+\itemize{
+  \item Universidade Federal Rural do Semi-Árido (UFERSA) [copyright holder]
+}
+
 }

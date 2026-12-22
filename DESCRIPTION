@@ -1,11 +1,13 @@
 Package: datacaged
 Title: CAGED Microdata Download and Storage in 'DuckDB'
 Version: 0.2.3
-Authors@R: 
+Authors@R: c(
     person("Alexsandro", "Prado",
            email   = "alexsandro.prado@ufersa.edu.br",
            role    = c("aut", "cre"),
-           comment = c(ORCID = "0000-0002-7072-3621"))
+           comment = c(ORCID = "0000-0002-7072-3621")),
+    person("Universidade Federal Rural do Semi-Árido (UFERSA)",
+           role    = "cph"))
 Description: Tools to download, parse, and store Brazilian CAGED 
     (Cadastro Geral de Empregados e Desempregados) microdata using 'DuckDB'. 
     Supports both legacy CAGED (pre-2020), Novo CAGED (2020+), and adjustment files, 
