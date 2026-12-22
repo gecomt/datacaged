@@ -24,6 +24,7 @@ knitr::opts_chunk$set(
 [![CRAN status](https://www.r-pkg.org/badges/version/datacaged)](https://CRAN.R-project.org/package=datacaged)
 [![CRAN checks](https://badges.cranchecks.info/summary/datacaged.svg)](https://cran.r-project.org/web/checks/check_results_datacaged.html)
 [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/datacaged)](https://cran.r-project.org/package=datacaged)
+[![INPI registration](https://img.shields.io/badge/INPI-BR512026012272--4-blue.svg)](#software-registration)
 
 > CAGED microdata straight into your 'DuckDB', with a complete pipeline ready for analysis.
 
@@ -199,6 +200,20 @@ Sys.setLanguage("en")     # English
 * Academic research
 * Formal employment monitoring
 * Econometric modelling
+
+## Software registration
+
+**dataCAGED** is registered as a computer program with Brazil's National Institute of Industrial Property (Instituto Nacional da Propriedade Industrial, INPI), under Law No. 9,609/1998.
+
+| Item | Details |
+|---|---|
+| Registration number | BR512026012272-4 |
+| Title | dataCAGED |
+| Rights holder | Universidade Federal Rural do Semi-Árido (UFERSA) |
+| Author | Alexsandro Gonçalves da Silva Prado |
+| Publication date | 27 August 2026 |
+| Certificate issued | 15 December 2026 |
+| Term of protection | 50 years from 1 January 2027 |
 
 ## Licence
 
