@@ -1,4 +1,4 @@
-# dataCAGED <img src="man/figures/datacaged.svg" align="right" height="138" alt="" />
+# dataCAGED <img src="man/figures/datacaged.svg" align="right" height="139" alt="" />
 
 *[Leia em Português](README.pt-BR.md)*
 
