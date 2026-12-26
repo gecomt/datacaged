@@ -217,7 +217,7 @@ O **dataCAGED** possui registro de programa de computador no Instituto Nacional 
 
 ## Licença
 
-MIT © Alexsandro Prado
+MIT © Universidade Federal Rural do Semi-Árido (UFERSA). Autor: Alexsandro Prado.
 
 ## Contato
 

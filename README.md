@@ -202,7 +202,7 @@ Sys.setLanguage("en")     # English
 
 ## Licence
 
-MIT © Alexsandro Prado
+MIT © Universidade Federal Rural do Semi-Árido (UFERSA). Author: Alexsandro Prado.
 
 ## Contact
 
